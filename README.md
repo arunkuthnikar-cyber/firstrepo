@@ -1,0 +1,1 @@
+# Prime Numbers: 1–100\n\nA small Python project that prints every prime number from 1 through 100.\n
